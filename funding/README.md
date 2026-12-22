@@ -3,7 +3,7 @@
 List of funded proposals from MeshJS at Cardano's Project Catalyst.
 
 > **Data Source**: Real data from Catalyst
-> **Last Updated**: December 14, 2026 at 11:22 AM UTC
+> **Last Updated**: December 21, 2026 at 02:58 AM UTC
 
 ## Overall Progress
 
